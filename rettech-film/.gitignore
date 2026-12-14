@@ -1,0 +1,5 @@
+node_modules/
+build/frames/
+build/*.log
+stills/
+sheet.py
