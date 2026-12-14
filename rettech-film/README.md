@@ -2,7 +2,7 @@
 
 An 86-second, 16:9 (1920×1080, 30 fps) black-and-white launch film for RetTech. Everything in it is generated in code: the 3D products, lighting, particles, typography and the soundtrack.
 
-**Final output:** `build/RetTech_Brand_Film.mp4`
+**Final output:** `build/RetTech_Brand_Film_web.mp4` (37 MB, committed). The master `build/RetTech_Brand_Film.mp4` (182 MB, CRF 17) is too large to commit; rebuild it with the ffmpeg command below.
 
 ## Structure (120 BPM, so every cut lands on a beat)
 
